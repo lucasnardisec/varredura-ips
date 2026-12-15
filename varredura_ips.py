@@ -1,10 +1,5 @@
 #!/usr/bin/env python3
-"""
-Varredura de IPs: ping sweep + varredura de portas TCP (opcional).
-
-Use APENAS em redes suas ou com autorização explícita.
-
-Exemplos:
+'''Exemplos:
     python varredura_ips.py 192.168.0.0/24
     python varredura_ips.py 192.168.0.0/24 -p 22,80,443,3389
     python varredura_ips.py 192.168.0.0/24 -p 1-1024 --csv resultado.csv
